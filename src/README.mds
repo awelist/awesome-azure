@@ -1,41 +1,80 @@
-doc "Awesome Name" {
+doc "Awesome Azure" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![DOI](https://zenodo.org/badge/1021720611.svg)](https://doi.org/10.5281/zenodo.19673182) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of awesome tools, resources, libraries, learning materials, and services related to Microsoft Azure.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Azure Portal](https://portal.azure.com/) – Access and manage all Azure services.
+    | - [Azure Documentation](https://learn.microsoft.com/en-us/azure/) – Comprehensive Azure product and service documentation.
+    | - [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/) – Guidance and best practices for designing cloud solutions.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Learning & Certifications" {
+    | - [Microsoft Learn: Azure](https://learn.microsoft.com/en-us/training/azure/) – Free online learning paths and modules for Azure.
+    | - [Azure Certifications](https://learn.microsoft.com/en-us/certifications/) – Official Microsoft certification programs for Azure.
+    | - [Cloud Skills Challenge](https://learn.microsoft.com/en-us/training/cloud-skills-challenge/) – Gamified learning experiences on Azure.
+  }
+
+  section "Development Tools" {
+    | - [Azure SDK for JavaScript](https://github.com/Azure/azure-sdk-for-js) – Official JavaScript SDKs for Azure services.
+    | - [Azure SDK for Python](https://github.com/Azure/azure-sdk-for-python) – Official Python SDKs for Azure services.
+    | - [Visual Studio Code Azure Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-azure-extension-pack) – Azure extension pack for VS Code.
+  }
+
+  section "Infrastructure as Code" {
+    | - [Azure Resource Manager (ARM) Templates](https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/overview) – Declarative templates for resource deployment.
+    | - [Terraform on Azure](https://learn.microsoft.com/en-us/azure/developer/terraform/) – Infrastructure automation with Terraform.
+    | - [Bicep](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview) – Domain-specific language for deploying Azure resources.
+  }
+
+  section "AI & Machine Learning" {
+    | - [Azure Cognitive Services](https://azure.microsoft.com/en-us/services/cognitive-services/) – Pre-built AI capabilities.
+    | - [Azure Machine Learning](https://azure.microsoft.com/en-us/services/machine-learning/) – Build, deploy, and manage ML models on Azure.
+    | - [Azure OpenAI Service](https://azure.microsoft.com/en-us/products/cognitive-services/openai-service/) – Access OpenAI models on Azure.
+  }
+
+  section "Databases & Storage" {
+    | - [Azure SQL Database](https://azure.microsoft.com/en-us/products/sql-database/) – Managed relational database.
+    | - [Azure Cosmos DB](https://azure.microsoft.com/en-us/products/cosmos-db/) – NoSQL database service.
+    | - [Azure Blob Storage](https://azure.microsoft.com/en-us/products/storage/blobs/) – Object storage service.
+  }
+
+  section "Monitoring & Security" {
+    | - [Azure Monitor](https://azure.microsoft.com/en-us/products/monitor/) – Full-stack monitoring solution.
+    | - [Azure Security Center](https://azure.microsoft.com/en-us/products/security-center/) – Unified security management and threat protection.
+    | - [Azure Sentinel](https://azure.microsoft.com/en-us/products/microsoft-sentinel/) – Cloud-native SIEM.
+  }
+
+  section "Community & Forums" {
+    | - [Microsoft Q&A for Azure](https://learn.microsoft.com/en-us/answers/topics/azure.html) – Official community Q&A.
+    | - [Stack Overflow Azure Tag](https://stackoverflow.com/questions/tagged/azure) – Azure-related questions on Stack Overflow.
+    | - [Azure Friday](https://channel9.msdn.com/Shows/Azure-Friday) – Weekly videos with Azure updates and demos.
+  }
+
+  section "Open Source Projects" {
+    | - [Azure CLI](https://github.com/Azure/azure-cli) – Command-line interface for Azure.
+    | - [Azure SDK Repositories](https://github.com/Azure) – Official SDKs and tools.
+    | - [Project Bicep](https://github.com/Azure/bicep) – Azure infrastructure as code language.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Cloud Native](https://github.com/awelist/awesome-cloud-native)**
+    | - **[Awesome DevOps](https://github.com/awelist/awesome-devops)**
+    | - **[Awesome Microsoft](https://github.com/awelist/awesome-microsoft)**
+    | - **[Awesome Kubernetes](https://github.com/awelist/awesome-kubernetes)**
   }
 
   section "Contribute" {
@@ -46,16 +85,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
