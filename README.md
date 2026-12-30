@@ -79,10 +79,10 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome Cloud Native](https://github.com/awelist/awesome-cloud-native)**
-- **[Awesome DevOps](https://github.com/awelist/awesome-devops)**
-- **[Awesome Microsoft](https://github.com/awelist/awesome-microsoft)**
-- **[Awesome Kubernetes](https://github.com/awelist/awesome-kubernetes)**
+- [Awesome Cloud Native](https://github.com/awelist/awesome-cloud-native)
+- [Awesome DevOps](https://github.com/awelist/awesome-devops)
+- [Awesome Microsoft](https://github.com/awelist/awesome-microsoft)
+- [Awesome Kubernetes](https://github.com/awelist/awesome-kubernetes)
 
 ## Contribute
 
